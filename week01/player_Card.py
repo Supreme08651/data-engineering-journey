@@ -1,0 +1,18 @@
+
+name = input("Player's Name: ")
+club = input("Club's Name: ")
+position = input("Position: ")
+idol = input("Favorite Player: ")
+age = int(input("Enter your age: ")) 
+
+print("============")
+print("PLAYER PROFILE")
+print("============")
+print("Name:", name)
+print("Club:", club)
+print("Position:", position)
+print("Idol:", idol)
+print("============")
+print("Welcome to the squad,",name,".")
+print("Next year you will be" , age + 1,".")
+print("============")

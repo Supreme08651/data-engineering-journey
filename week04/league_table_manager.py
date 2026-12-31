@@ -21,14 +21,12 @@ def update_table(table, line):
     table[away] = table.get(away, 0) + points_for(away_goals, home_goals)
 
 def main():
-    matches = [
-            "Arsenal 2 - 1 Chelsea",
-            "Chelsea 1 - 1 Arsenal",
-            "Arsenal 0 - 3 Spurs"
-            ]
     table = {}
 
-    for match in matches:
+    while True:
+        match = input("Enter a match (or press Enter to finish): ")
+        if not match:
+            break
         update_table(table, match)
 
     standings = sorted(table.items(), key=lambda item: item[1], reverse=True)
